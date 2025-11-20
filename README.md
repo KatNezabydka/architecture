@@ -58,5 +58,4 @@ Even though you do not define an architecture, following the next principles wil
 * [system-design](https://github.com/karanpratapsingh/system-design)
 * [CleanArchitecture](https://github.com/ardalis/CleanArchitecture)
 * [Awesome CTO](https://github.com/kuchin/awesome-cto)
-* [Микрослужбы .NET: Архитектура контейнерных приложений](https://learn.microsoft.com/ru-ru/dotnet/architecture/microservices/)
 * [Azure application architecture fundamentals](https://learn.microsoft.com/en-us/azure/architecture/guide/)
